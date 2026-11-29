@@ -168,6 +168,14 @@ itself was superseded. Historical archives may retain their original
 lowercase or older markers; those names are provenance, not a separate version
 system or method.
 
+An active release may deliberately carry forward an unchanged file with an
+older version marker. Such a file is part of the later release only when the
+release's reader route or manifest selects it as an unchanged active component;
+it is not renamed merely to make every filename match the release number.
+Conversely, repository presence alone does not make an archived, research or
+comparison file part of the current release. When content changes, a new
+versioned successor preserves a reconstructible route to the predecessor.
+
 New to KSODI? Begin with
 [Start Here — KSODI Reading Order](./START_HERE.md), then use
 [Which KSODI Scope Do I Need?](./WHICH_KSODI.md) as the second-step choice

@@ -89,6 +89,14 @@ method. Unmigrated active private or implementation-example paths must be
 treated as controlled naming follow-up, not silently normalized during an
 unrelated edit.
 
+An older file marker does not by itself decide current release membership. A
+later release may explicitly carry an unchanged earlier-versioned file forward
+through its reader route or manifest; do not manufacture a renamed duplicate
+where the content did not change. Repository presence alone is not selection:
+archives, research artifacts and comparison sources remain outside the active
+release unless the release register explicitly includes them. Where content
+changes, preserve an explicit predecessor/successor route.
+
 Historical KSODI/EDEN PoC ideas from the V2/V3 exploration context are retained
 under `archive/experimental-poc-v2-v3/`. They are development history, not
 current v3.51 method, implementation, validation, compliance or deployment
