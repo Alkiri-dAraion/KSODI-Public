@@ -43,6 +43,11 @@ of that release. Consult the root [README](./README.md),
 
 The currently visible v3.52 investigation route includes:
 
+- a public [observation-data and lineage map](./KSODI-Observation-Data-and-Lineage-Model_V352.md)
+  that asks which state of which observed object is represented at which
+  resolution and under which declared question, profile and evidence boundary;
+- a bounded introduction to the V3.60 TIE direction that distinguishes a
+  transient observation unit from its possible persistent versioned record;
 - Basic Visuals and more accessible reader views;
 - preservation of drill-down routes from a view to operands, profiles,
   statuses and evidence;
@@ -53,6 +58,11 @@ The currently visible v3.52 investigation route includes:
 
 These are research and documentation directions. They are not a complete
 scope, fixed priority order or dated commitment.
+
+The logical model is storage-technology-independent and uses text and OCR only
+as first examples. It does not narrow KSODI to one carrier or domain, activate
+TIE as a V3.52 operand, or define the still-evolving V3.60 relational
+architecture.
 
 
 ## Longer-term research direction — reconstructive macrostates

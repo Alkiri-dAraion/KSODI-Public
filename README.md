@@ -242,6 +242,21 @@ release; semantic, attribution and publication decisions remain separate.
 
 
 > [!NOTE]
+> **V3.52 direction — what exactly is being observed?**
+> Before selecting charts, KSODI now makes the underlying object question
+> explicit: which state of which observed object, at which resolution and
+> under which question, profile and evidence boundary is being calculated or
+> displayed? The public
+> [Observation Data and Lineage Model](./KSODI-Observation-Data-and-Lineage-Model_V352.md)
+> maps where declared, source-derived, instrument-observed, method-calculated,
+> reconstructed and displayed data come from. It also introduces the bounded
+> V3.60 TIE direction, distinguishes a transient observation unit from its
+> persistent record and uses OCR as one example of the field/entity/relation
+> problem. It changes no released v3.51 formula or gate and prescribes no
+> database technology.
+
+
+> [!NOTE]
 > **Longer-term research direction — reconstructive macrostates.**
 > Work on the later R-family has brought the underlying question of the observed
 > KSODI macro-object into sharper focus. KSODI is now examining whether

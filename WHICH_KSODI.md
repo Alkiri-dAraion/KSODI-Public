@@ -165,6 +165,13 @@ coherence, geometry and pace require separate parallel branches.
 This repository documents the KSODI method and gives implementation
 orientation. It is not itself the full executable implementation.
 
+Before choosing fields, entities, database rows or visual encodings, read the
+[KSODI Observation Data and Lineage Model — V3.52 Direction](./KSODI-Observation-Data-and-Lineage-Model_V352.md).
+It separates occurrence, carrier, observed unit, admitted evidence, persistent
+record, method application, result and view. This is especially relevant for
+OCR and document-processing systems, where page regions, fields, tokens,
+entity mentions, relations and revisions must not silently become one object.
+
 Before storing operator values, constructing trajectories or evaluating
 relational layers, read the root
 [KSODI Implementation Guardrails](./IMPLEMENTATION_GUARDRAILS_V351.md). They define
