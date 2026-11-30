@@ -143,6 +143,22 @@ A signal, document event, OCR finding or still-unknown object may enter an
 observable relation to the workspace without thereby acquiring known meaning,
 intention or entity identity.
 
+Interaction, influence or communicative relevance may also exist without being
+recognised by the current Observer or resolved by the current instrument. A
+TIE is formed for this observation route only when the occurrence, trace or
+effect reaches the declared workspace and becomes distinguishable under the
+declared question, profile, instrument and evidence boundary. The absence of
+an observed TIE therefore does not prove the absence of interaction. It may
+instead expose missing access, inadequate resolution, an unsuitable
+instrument, an unnoticed object or an evidence cutoff outside the occurrence.
+
+`Unnoticed` remains deliberately non-intentional at this boundary. A trace may
+have disappeared into noise, fallen outside attention or resolution, arrived
+through an ordinary mistake, or have been concealed deliberately. These are
+different later explanations. Non-detection alone establishes none of them;
+any assessment of deliberate concealment, hostile introduction or intention
+requires its own evidence, role, question and cutoff.
+
 The TIE itself is transient. When it is captured, a persistent versioned record
 may preserve its observable properties, boundaries and provenance. The record
 does not make the occurrence persistent and does not become identical to a

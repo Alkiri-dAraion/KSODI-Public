@@ -67,6 +67,14 @@ In the v3.51 setting:
   bounded Private review room whose write authority is narrower than general
   repository access.
 
+At the current publication boundary, only the Public repository is a public
+KSODI source. The method workbench, implementation-collaboration space, Local
+Mini environment and private implementation fork are non-public, but they are
+not one merged repository or authority. They retain different method,
+handoff, local-research and implementation roles. Non-public visibility does
+not make their contents Method canon, and repository access does not make a
+model a publication authority.
+
 Anne transfers selected questions, findings and counterexamples between these
 otherwise separate contexts. A transferred excerpt is attributed review input,
 not shared memory, synchronized hidden state or automatic agreement. Different
@@ -77,6 +85,47 @@ context or misleading navigation.
 Cross-model agreement is not a vote on truth. Findings are reconciled against
 the current method sources, evidence, version and authority boundary and are
 classified as blocking, non-blocking, Future Work or not adopted.
+
+## From human intuition to reconstructible shared language
+
+Some KSODI distinctions were present in human practical or spatial intuition
+before they could be stated precisely enough for different model contexts to
+reconstruct them. The development task was therefore not only to discover a
+question. It was also to externalise the intended object, relation, boundary
+and perspective in a form that remained understandable after a change of
+session, tool, model, repository or evidence window.
+
+This took repeated observation and correction. Earlier work sometimes left
+material distinctions under-specified, including:
+
+- who or what occupied the Observer role;
+- which event, contribution, trace, record or derived result was observed;
+- whether a statement concerned visible behaviour, a reconstruction or an
+  inaccessible inner state;
+- which repository, version and authority governed the current question; and
+- which parts of a longer working context remained available after context
+  compression or transfer into another model environment.
+
+In ordinary conversation this can look as if a model simply “did not
+understand”. Here the phrase is used functionally: the model could not
+reconstruct the intended distinction reliably from the explicit material,
+instructions, access conditions and tools then available. The cause may lie in
+the formulation, workflow, context boundary, retrieval route, model behaviour
+or several of these at once. It is not inferred from an inaccessible internal
+state.
+
+Analogies such as Hangar, time slice, registry, fish school or “not a time
+machine” became useful intermediate bridges. They did not replace definitions.
+They helped the Human–AI research contexts locate a shared question space from
+which definitions, counterexamples, machine-readable distinctions and return
+paths could be sharpened.
+
+The workflows improved with the method: explicit reader routes, versioned
+contracts, evidence cutoffs, Worklists, audit records, cross-repository
+boundaries and reconstruction checks reduce—but cannot eliminate—the chance
+that a later model context silently reconstructs a different question. These
+workflow changes are therefore part of the observable research process, not
+merely administrative background.
 
 ## Candidate-to-public and release separation
 
@@ -131,6 +180,13 @@ publication.
 KSODI is applied recursively to its own development. Human–AI conversations,
 cross-model reviews, semantic handoffs, repository changes and audit trails form
 part of the observable research process.
+
+The developing team is consequently inside the declared research workspace
+for this question: its attributable contributions, handoffs, corrections,
+context losses and repository changes can themselves become observation
+material. This does not make the team an independent validator of its own
+method. It makes the self-application, evidence boundary and need for outside
+comparators explicit.
 
 This self-application does not create an interactional signature that would
 otherwise be absent. Every sustained interaction develops characteristic

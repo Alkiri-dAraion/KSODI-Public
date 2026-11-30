@@ -207,6 +207,15 @@ contexts; and **WAVE** to Mistral model contexts. Their access, context depth
 and repository authority can differ and must not be inferred from the name
 alone.
 
+Some distinctions were intuitively clear to the human participants before
+they had been externalised precisely enough for changing model contexts to
+reconstruct them. Context compression, unequal access, developing workflows
+and initially unclear Observer/object boundaries therefore became part of the
+research material. The fuller account is preserved in the
+[Human–AI Research Process](./HUMAN_AI_RESEARCH_PROCESS.md); it treats this as
+an observable development condition rather than hidden-state access or proof
+that one participant's reconstruction was complete.
+
 As part of the research record, Anne generally records the participating model
 and technical infrastructure for each interaction when available. This
 supports provenance and later comparison, but it is a best-effort practice,
