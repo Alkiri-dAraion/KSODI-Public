@@ -57,7 +57,7 @@ need only a short README overflight before following the same reading route.
 > information difference or impulse appears relative to the declared baseline
 > (`I`)? This is a reader orientation, not the formal measurement contract.
 > Continue with the
-> [Layer-1 operator questions and methods](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/README.md).
+> [Layer-1 operator questions and methods](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md).
 >
 > KSODI does not predefine one universal evaluation for every field. It
 > provides a shared baseline architecture for building and testing
@@ -78,7 +78,7 @@ matrices. You do not need to read it linearly before choosing a useful route.
 | Time or question | Suggested route |
 | --- | --- |
 | About one minute: what is this? | Read this `At a glance` block, then [Why KSODI Exists](#why-ksodi-exists). |
-| I first want to understand the five operator questions | Use the [Layer-1 operator overview](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/README.md), then open only the operator methods relevant to your question. |
+| I first want to understand the five operator questions | Use the [Layer-1 operator overview](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md), then open only the operator methods relevant to your question. |
 | I want a usable reflection aid | Start with [KSODI-Light](./KSODI-Light/README.md); its approximate `0–5` guidance is not formal Observer measurement. |
 | I need to select the right formal scope | Use [START_HERE](./START_HERE.md), then [WHICH_KSODI](./WHICH_KSODI.md). |
 | I want to inspect the mathematics or research maturity | Continue with the [Architecture](./KSODI-Architecture_V351.md), [Research Status](./KSODI-Research-Status-and-Open-Questions_V351.md) and the relevant versioned layer files. |

@@ -14,7 +14,7 @@ separate companion:
 
 Read together with:
 
-- [v3.51 Layer-1 measurement-basis contract](../Layer-1_KSODI-Operators_V350/LAYER_1_MEASUREMENT_BASIS_AND_REFERENCE_DISCIPLINE_V351.md)
+- [v3.51 Layer-1 measurement-basis contract](../Layer-1_KSODI-Operators_V352/LAYER_1_MEASUREMENT_BASIS_AND_REFERENCE_DISCIPLINE_V351.md)
 
 The identity, representation and downstream rules required to read this file
 are stated here. Later v3.51 Layer-3 files may add derived IK views without

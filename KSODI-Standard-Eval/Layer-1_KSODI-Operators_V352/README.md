@@ -13,6 +13,19 @@ its Source-Need Gate. Independent runtime conformance remains outstanding.
 These packages are part of the full tagged v3.51 release. Independent runtime
 conformance remains a separate evidence question.
 
+For V3.52, the five V3.51 methods, their implementation companions, the O
+Source-Need Gate, the measurement-basis discipline, the operator-distinction
+research note and the complete V3.51 authoring template are carried forward
+unchanged. V3.52 adds a shared observation-object, record-lineage and visual
+projection seam. This additive precision does not alter an operator formula,
+create another coordinate or activate a V3.60 TIE registry, R-family object,
+database or Controller.
+
+Version inheritance is deliberate: a file that retains `V351` in its name can
+remain part of the V3.52 release when its exact content is carried forward
+unchanged. The later release version does not require cosmetic duplication of
+an unchanged Method artifact.
+
 ## What this folder contains
 
 Layer 1 observes one explicitly identified, source-attributed target event at a
@@ -30,6 +43,40 @@ time. Each applicable static operator produces one scalar coordinate:
 Each name denotes an observable operator dimension: Observable Context
 Completeness, Observable Structural Coherence, Observable Grounded
 Objectivity, Observable Clarity and Observable Information Impulse.
+
+## Observation object, application, result and view
+
+Layer 1 evaluates one declared target event or observed unit under one
+operator-specific question, profile and evidence boundary. V3.52 makes the
+following logical route explicit:
+
+```text
+domain-native object or occurrence
+  -> retained carrier and revision, where applicable
+  -> declared target event / observed unit
+  -> admitted evidence and concrete measurement-basis instance
+  -> operator application
+  -> typed operator-result record
+  -> optional window, aggregate or display projection
+```
+
+These are not interchangeable identities. A document, message, segment,
+field, token or detected region is not automatically the target event. Equal
+content, equal numeric values or equal display coordinates do not merge two
+occurrences, applications or records.
+
+Evidence available at a later cutoff may support a new linked assessment. It
+does not rewrite the earlier evidence boundary or make the earlier Observer
+retrospectively aware of material that was then unavailable, undetected or not
+admitted. Presence, detection, role resolution, evidence admission and
+evaluation remain separate where the question requires that distinction.
+
+A visual mark is a projection over an attributable record. It is not a new
+measurement and must retain a drill-down route to the exact result,
+application, profile, basis, evidence cutoff, transformations and known loss.
+See the root
+[Observation Data and Lineage Model V3.52](../../KSODI-Observation-Data-and-Lineage-Model_V352.md)
+for the cross-layer data and lineage orientation.
 
 ## The five questions in plain language
 
@@ -99,6 +146,26 @@ admitted cardinality and profile.
     and not a replacement for the carrier-neutral method; independent runtime
     conformance remains outstanding
 
+## Shared V3.52 additive companions
+
+The following V3.52 files apply across K, S, O, D and I without replacing the
+five versioned Method definitions:
+
+- [Layer 1 Observation Object and Lineage Companion V3.52](./LAYER_1_OBSERVATION_OBJECT_AND_LINEAGE_COMPANION_V352.md)
+  — maps native objects, target resolution, applications, typed results,
+  later reassessment and display projections while preserving the operator
+  questions and formulas;
+- [Layer 1 Typed Visual and Lineage Reference V3.52](./LAYER_1_TYPED_VISUAL_AND_LINEAGE_REFERENCE_V352.md)
+  — one synthetic two-cutoff reference using an object/evidence passport,
+  typed K/S/O/D/I views and paired human-readable timeline/developer lineage;
+- [Layer 1 Operator Template V3.52](./OPERATOR_TEMPLATE_V352.md)
+  — an additive object, record, status and visual-projection review scaffold
+  used together with the complete
+  [V3.51 operator template](./OPERATOR_TEMPLATE_V351.md).
+
+The V3.52 template is not a cumulative replacement for the V3.51 template.
+Neither template is another Method component or an implementation mandate.
+
 ## Shared measurement and result discipline
 
 Operator results are bound to their declared observation object. A future
@@ -118,6 +185,14 @@ Each operator uses its own declared, versioned measurement basis:
 | `O` | Source-Need Gate and, where numeric O may open, a visible admissible non-empty reference space | required-but-unavailable support is not low O |
 | `D` | carrier, segmentation, detector, local-support/dispersion and normalization profile | clarity is not grounding, context fit or Shannon capacity |
 | `I` | visible admitted static information baseline and representation profile | retrieval is profile-dependent; a predecessor diagnostic is not canonical I or `Delta I` |
+
+For O, a low valid numeric value may reflect weak observable support, an
+unsuitable admitted reference space, material outside that space or limited
+detector sensitivity or coverage under an otherwise valid declared profile.
+Invalid detector configuration, execution failure or calculation failure is a
+processing failure and produces no valid O result. Required reference material
+that cannot be inspected remains `not_observable`; absence of a valid
+operator-domain basis remains `not_applicable`.
 
 The common external Layer-1 result handed toward Z is:
 
@@ -171,6 +246,16 @@ Reader routes are therefore purpose-specific:
   authoring or reviewing an operator specification. It is a transparent
   developer/reviewer resource, not an additional method component and not
   required merely to apply the released operators.
+- use the [V3.52 observation-object and lineage
+  companion](./LAYER_1_OBSERVATION_OBJECT_AND_LINEAGE_COMPANION_V352.md) when
+  mapping domain-native objects, applications, results, reassessments and
+  display projections across operators;
+- use the [V3.52 typed visual and lineage
+  reference](./LAYER_1_TYPED_VISUAL_AND_LINEAGE_REFERENCE_V352.md) to inspect
+  typed nonresults, evidence cutoffs and the reverse route from a visual mark;
+- use the [additive V3.52 operator template](./OPERATOR_TEMPLATE_V352.md)
+  together with—not instead of—the complete V3.51 template when authoring or
+  reviewing later operator material.
 
 ## Reader path inside each operator
 
@@ -287,9 +372,13 @@ Read together with:
 - [root architecture](../../KSODI-Architecture_V351.md)
 - [conceptual note v3.51](../../Conceptual-Note_V351.md)
 - [shared Hangar method note](../../KSODI-Hangar_V351.md)
+- [observation data and lineage model v3.52](../../KSODI-Observation-Data-and-Lineage-Model_V352.md)
 - [implementation guardrails](../../IMPLEMENTATION_GUARDRAILS_V351.md)
 - [v3.51 measurement-basis and reference discipline](./LAYER_1_MEASUREMENT_BASIS_AND_REFERENCE_DISCIPLINE_V351.md)
 - [v3.51 shared operator template](./OPERATOR_TEMPLATE_V351.md)
+- [v3.52 observation-object and lineage companion](./LAYER_1_OBSERVATION_OBJECT_AND_LINEAGE_COMPANION_V352.md)
+- [v3.52 typed visual and lineage reference](./LAYER_1_TYPED_VISUAL_AND_LINEAGE_REFERENCE_V352.md)
+- [v3.52 additive operator template](./OPERATOR_TEMPLATE_V352.md)
 - [v3.51 bounded operator-distinction research note](./LAYER_1_OPERATOR_DISTINCTION_WORKING_NOTE_V351.md)
 - [public implementation examples](../../implementation-examples/README.md)
 

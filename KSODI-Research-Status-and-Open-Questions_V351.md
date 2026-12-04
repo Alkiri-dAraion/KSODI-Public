@@ -498,7 +498,7 @@ certifications or production guarantees.
 ## 11. Repository reading path
 
 - Layer 1 definitions:
-  [K/S/O/D/I operator entry](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/README.md).
+  [K/S/O/D/I operator entry](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md).
 - Layer 2 definition:
   [State Vector Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md).
 - Layer 3 definition:

@@ -18,6 +18,10 @@ monadic KSODI-Standard-Eval v3.51 line (`K/S/O/D/I -> Z -> IK`) plus the
 published KSODI-Full Layer 4 `R_0` gate and Layer 5 `IK_rel` projection.
 Tag `v3.51`, its GitHub Release and its DOI identify the fixed current citation
 snapshot; later changes on `main` do not alter it retroactively.
+Moving `main` additionally contains the bounded V3.52 Layer-1 release
+container with unchanged V3.51 operator contracts and additive object-lineage,
+visual-reference and authoring companions. This mixed-version moving surface
+is not yet a V3.52 tag, Release or DOI snapshot.
 Private method material for `R_geom` and `R_pace` awaits complete public review
 and infrastructure revalidation; Layer 8 remains staged research without a
 defined architecture. Cached pages may show earlier v3.3 or v3.42 states of
@@ -74,6 +78,7 @@ For current canonical method files and folders, use the uppercase path marker
 
 - `V350` means Version 3.50 / 3.5;
 - `V351` means Version 3.51;
+- `V352` means Version 3.52;
 - `V342` means Version 3.42.
 
 Prose may use forms such as `v3.5`; the canonical marker inside a current file
@@ -96,6 +101,14 @@ where the content did not change. Repository presence alone is not selection:
 archives, research artifacts and comparison sources remain outside the active
 release unless the release register explicitly includes them. Where content
 changes, preserve an explicit predecessor/successor route.
+
+For an active versioned layer package, distinguish the release container from
+the files it contains. When the selected package gains release-specific
+content, its active directory marker must match that release even when
+unchanged predecessor files inside retain their exact earlier version markers.
+For example, the V3.52 Layer-1 directory may contain carried-forward V3.51
+Method files beside additive V3.52 companions. Every PreRelease pass checks
+content version, directory version, target path and incoming links together.
 
 Historical KSODI/EDEN PoC ideas from the V2/V3 exploration context are retained
 under `archive/experimental-poc-v2-v3/`. They are development history, not
@@ -128,7 +141,7 @@ according to the question being answered:
 
 | Question or level | Read first | Authority boundary |
 | --- | --- | --- |
-| Where do I begin, and which KSODI scope answers my question? | [START_HERE.md](./START_HERE.md), then [WHICH_KSODI.md](./WHICH_KSODI.md), then the root [README.md](./README.md) | shared picture and reading order, scope selection, then current moving-public v3.51 overview; `AGENTS.md` remains the agent preflight |
+| Where do I begin, and which KSODI scope answers my question? | [START_HERE.md](./START_HERE.md), then [WHICH_KSODI.md](./WHICH_KSODI.md), then the root [README.md](./README.md) | shared picture and reading order, scope selection, then the moving Public overview with its fixed v3.51 release and bounded V3.52 additions; `AGENTS.md` remains the agent preflight |
 | Where can a human reader first meet the purpose, people and development story without beginning in the formal vocabulary? | [ABOUT.md](./ABOUT.md) | human-near orientation and provenance; it does not replace the scope guide, Conceptual Note or versioned method files |
 | What is KSODI, and what is currently public? | Briefly check [README.md](./README.md) after the entry sequence | public overview, current version, method continuity and release boundary; not a competing first step |
 | How are the layers and branches arranged? | [KSODI Architecture V351](./KSODI-Architecture_V351.md) | canonical root topology, dependencies and layer order |
@@ -141,7 +154,7 @@ according to the question being answered:
 | Which selected v3.51 method-edge questions remain intentionally open? | [Open Research Questions V351](./OPEN_RESEARCH_QUESTIONS_V351.md) | public research companion; candidate investigation routes are not method canon, implementation promises or action authority |
 | Which longer-term hypothesis examines KSODI states as reconstructive macrostates? | [Reconstructive Macrostate Research Note](./KSODI-Reconstructive-Macrostate-Research-Note.md) | public non-canonical research hypothesis; it does not redefine `Z`, provenance schemas, operators, released layers or version allocation |
 | Where did the Hangar image come from, and where does the analogy stop? | [Hangar Origin and Analogy Companion V351](./KSODI-Hangar_Origin-and-Analogy-Companion_V351.md), then [KSODI Hangar V351](./KSODI-Hangar_V351.md) | explanatory origin and analogy boundary first; the formal Hangar note and versioned layer methods retain authority |
-| How are Layer-1 observations defined? | [Layer-1 operator entry](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/README.md), then the linked versioned operator file | the versioned operator file is authoritative for that operator's formula, profile and applicability |
+| How are Layer-1 observations defined? | [Layer-1 operator entry](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md), then the linked versioned operator file | the versioned operator file is authoritative for that operator's formula, profile and applicability |
 | How is the Layer-2 state vector assembled? | [Layer-2 Z entry](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/README.md), then [State Vector Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md) | the versioned Z method controls typed assembly, complete/partial views, dynamics and downstream boundaries |
 | How may Z be stored or operationalized? | [Z Implementation Companion](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_Implementation-Companion_V351.md) | conditional public guidance; the adjacent Z method remains authoritative and no production stack is implied |
 | How is monadic IK evaluated? | [Layer-3 IK entry](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md), then [Monadic IK](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/KSODI_Monadic-Interaction-Coherence-IK_V351.md) | the versioned IK method controls weighted and fixed-reference readings, reduced projections, dynamics, windows and the relational boundary |
@@ -152,8 +165,8 @@ according to the question being answered:
 | How may IK_rel be stored or operationalized? | [IK_rel Implementation Companion](./KSODI-Full/Layer-5_KSODI-Dyadic-Relational-Coherence-IK_rel_V350/KSODI_Dyadic-Relational-Coherence-IK_rel_Implementation-Companion_V351.md) | conditional public guidance; the adjacent IK_rel method remains authoritative and no production stack or Controller is implied |
 | How are observation and controlled action separated? | [Observability and Controlled-Action Boundary v3.51](./KSODI-Full/KSODI_Observability-and-Controlled-Action-Boundary_V351.md) | conceptual action-adjacent orientation; it is not a method, policy or Controller specification |
 | How may the method be stored or implemented? | [KSODI Implementation Guardrails](./IMPLEMENTATION_GUARDRAILS_V351.md) | implementation contract; implementation examples do not redefine the method |
-| How may Operator I be operationalized in a Conversation-/Retrieval-oriented profile? | [Operator I v3.51 Implementation Companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-I_Implementation-Companion_V351.md) | conditional public implementation guidance; the adjacent Operator-I method remains authoritative and independent runtime conformance remains outstanding |
-| How may Operator D be operationalized under a declared detector/carrier profile? | [Operator D v3.51 Implementation Companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-D_Implementation-Companion_V351.md) | conditional public implementation guidance; the adjacent Operator-D method file remains authoritative and independent runtime conformance remains outstanding |
+| How may Operator I be operationalized in a Conversation-/Retrieval-oriented profile? | [Operator I v3.51 Implementation Companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-I_Implementation-Companion_V351.md) | conditional public implementation guidance; the adjacent Operator-I method remains authoritative and independent runtime conformance remains outstanding |
+| How may Operator D be operationalized under a declared detector/carrier profile? | [Operator D v3.51 Implementation Companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-D_Implementation-Companion_V351.md) | conditional public implementation guidance; the adjacent Operator-D method file remains authoritative and independent runtime conformance remains outstanding |
 | How do Project, Method, Framework, Protocol, Observer and a future Controller differ? | [KSODI Framework and Protocol naming transition v3.51](./KSODI-Framework-and-Protocol-Naming-Transition_V351.md) | naming, system and responsibility boundary; not a formula source or validated protocol |
 | How did the work develop, and who contributed in which role? | [Human–AI Research Process](./HUMAN_AI_RESEARCH_PROCESS.md), [Contributors](./Contributors.md), [German timeline](./docs/timeline/KSODI_Timeline_seit_2023-05.md), [English timeline](./docs/timeline/KSODI_Timeline_since_2023-05.md) | provenance and chronology; historical wording does not override current method files |
 | How should the repository be cited? | [CITATION.cff](./CITATION.cff) | citation metadata for the published v3.51 snapshot and its version DOI |
@@ -489,9 +502,10 @@ Morse-like signal and robot examples when explaining these distinctions.
 
 ## Layer-1 Reader and Audit Boundary
 
-Use the public
-[`Layer-1_KSODI-Operators_V350/README.md`](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/README.md)
-as the entry surface for the released operators.
+Use the public moving-main
+[`Layer-1_KSODI-Operators_V352/README.md`](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md)
+as the entry surface for the unchanged released V3.51 operators and the
+bounded additive V3.52 Layer-1 companions.
 
 Keep three orders distinct: coordinate order `(K,S,O,D,I)`, preferred
 sender-side formation `K -> S -> O -> D -> I`, and preferred iterative

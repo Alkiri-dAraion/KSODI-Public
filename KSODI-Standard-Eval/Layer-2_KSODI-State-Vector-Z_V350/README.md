@@ -104,7 +104,7 @@ named profiles.
 
 ## Governing public anchors
 
-- [Layer-1 measurement-basis discipline](../Layer-1_KSODI-Operators_V350/LAYER_1_MEASUREMENT_BASIS_AND_REFERENCE_DISCIPLINE_V351.md)
+- [Layer-1 measurement-basis discipline](../Layer-1_KSODI-Operators_V352/LAYER_1_MEASUREMENT_BASIS_AND_REFERENCE_DISCIPLINE_V351.md)
 - [State Vector Z method](./KSODI_State-Vector-Z_V351.md)
 - [Z implementation companion](./KSODI_State-Vector-Z_Implementation-Companion_V351.md)
 

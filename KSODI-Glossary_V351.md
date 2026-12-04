@@ -294,8 +294,10 @@ The formal Observer coordinate order is `(K,S,O,D,I)`. This order does not
 make the operators one serial causal pipeline or a complete theory of
 communication, cognition, relation, truth or control.
 
-Source: current Layer-1 files under
-[KSODI Operators v3.50](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/).
+Source: the current
+[Layer-1 V3.52 release container](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/),
+which carries forward the unchanged V3.51 operator methods and adds the
+bounded V3.52 lineage and visual companions.
 
 <a id="ksodi-method"></a>
 <a id="ksodi-project"></a>
@@ -810,7 +812,7 @@ grounding.
 | `KΣ_A(Hangar)` | typed K distribution/view; not one participant state or one universal scalar |
 | K-specific diagnostic boundary | component evidence and missingness may be retained, but optional diagnostics do not become extra Z coordinates |
 
-Authoritative source: [Operator K v3.51 method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-K_Observable-Context-Completeness_V351.md).
+Authoritative source: [Operator K v3.51 method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-K_Observable-Context-Completeness_V351.md).
 
 ### 4.6 `S` — Observable Structural Coherence
 
@@ -857,8 +859,8 @@ Minimal and extended S profiles are predeclared alternatives. Required
 components may not be removed event by event and remaining weights silently
 renormalized.
 
-Authoritative sources: [Operator S v3.51 method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-S_Observable-Structural-Coherence_V351.md),
-[S v3.51 implementation companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-S_Implementation-Companion_V351.md).
+Authoritative sources: [Operator S v3.51 method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-S_Observable-Structural-Coherence_V351.md),
+[S v3.51 implementation companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-S_Implementation-Companion_V351.md).
 
 ### 4.7 `O` — Observable Grounded Objectivity
 
@@ -927,9 +929,9 @@ adaptation of the operator calculations under explicit versioned contracts.
 KSODI neither replaces those tools nor by itself supplies complete
 disciplinary conclusions.
 
-Authoritative sources: [Operator O v3.51 method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-O_Observable-Grounded-Objectivity_V351.md),
-[O v3.51 Source-Need Gate](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-O_Source-Need-Gate_V351.md),
-[O v3.51 implementation companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-O_Implementation-Companion_V351.md).
+Authoritative sources: [Operator O v3.51 method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-O_Observable-Grounded-Objectivity_V351.md),
+[O v3.51 Source-Need Gate](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-O_Source-Need-Gate_V351.md),
+[O v3.51 implementation companion](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-O_Implementation-Companion_V351.md).
 
 ### 4.8 `D` — Observable Clarity
 
@@ -973,7 +975,7 @@ local support separate from excess variation/dispersion.
 If V is `not_applicable` or unavailable under an L/V profile, it does not
 become zero and does not authorize undeclared fallback to L-only.
 
-Authoritative source: [Operator D method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-D_Observable-Clarity_V351.md).
+Authoritative source: [Operator D method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-D_Observable-Clarity_V351.md).
 
 ### 4.9 `I` — Observable Information Impulse
 
@@ -1023,7 +1025,7 @@ families:
 I_ref != C_seq,I != Delta I
 ```
 
-Authoritative source: [Operator I method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/KSODI_Operator-I_Observable-Information-Impulse_V351.md).
+Authoritative source: [Operator I method](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-I_Observable-Information-Impulse_V351.md).
 
 ### 4.10 Cross-operator collision and reconstruction guard
 
@@ -1984,7 +1986,7 @@ empirical validation.
 | Terrain | Reader section | Primary public route |
 | --- | --- | --- |
 | scope, architecture and shared vocabulary | Sections 0–3 | [Architecture v3.51](./KSODI-Architecture_V351.md) |
-| KSODI-Light and K/S/O/D/I | Section 4 | [KSODI-Light](./KSODI-Light/README.md) and [Layer 1](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/README.md) |
+| KSODI-Light and K/S/O/D/I | Section 4 | [KSODI-Light](./KSODI-Light/README.md) and [Layer 1](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md) |
 | complete typed Z | Section 5 | [Layer 2](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/README.md) |
 | monadic IK | Section 6 | [Layer 3](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md) |
 | relational gate R0 | Section 7 | [Layer 4](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/README.md) |

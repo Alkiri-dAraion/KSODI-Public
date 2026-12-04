@@ -14,7 +14,7 @@ It is not executable software or a runtime-conformance result.
 
 Canonical method route:
 
-- [KSODI-Standard-Eval Layer 1 operators](../../KSODI-Standard-Eval/Layer-1_KSODI-Operators_V350/README.md)
+- [KSODI-Standard-Eval Layer 1 operators](../../KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md)
 - [KSODI-Standard-Eval](../../KSODI-Standard-Eval/README.md)
 - [KSODI-Full](../../KSODI-Full/README.md)
 

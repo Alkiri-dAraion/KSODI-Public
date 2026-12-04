@@ -16,7 +16,7 @@ Observer architecture.
 Read together with:
 
 - [`KSODI_State-Vector-Z_V351.md`](./KSODI_State-Vector-Z_V351.md), the controlling method;
-- the [v3.51 Layer-1 measurement-basis discipline](../Layer-1_KSODI-Operators_V350/LAYER_1_MEASUREMENT_BASIS_AND_REFERENCE_DISCIPLINE_V351.md).
+- the [v3.51 Layer-1 measurement-basis discipline](../Layer-1_KSODI-Operators_V352/LAYER_1_MEASUREMENT_BASIS_AND_REFERENCE_DISCIPLINE_V351.md).
 
 ## 0. Authority boundary
 
