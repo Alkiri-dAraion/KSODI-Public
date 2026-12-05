@@ -663,8 +663,8 @@ not required to compress its cloud, strata or multimodality into one mean.
 
 The detailed contract and reference evidence remain in Layer 3:
 
-- [IK v3.51 window and aggregation-order contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md);
-- [window-order reference results](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/WINDOW_AGGREGATION_ORDER_REFERENCE_RESULTS.md).
+- [IK v3.51 window and aggregation-order contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md);
+- [window-order reference results](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_V351_REFERENCE_REVIEW/WINDOW_AGGREGATION_ORDER_REFERENCE_RESULTS.md).
 
 This seam does not amend the layer formulas, select one
 physical storage design or authorize a relational/Controller interpretation.
@@ -958,7 +958,7 @@ compatible movement beside one another. The machine-readable Hangar retains
 complete typed `Z`, profiles, trajectories, windows and provenance. An alert
 exposes a diagnostic bundle and reverse path to its basis; it is not an error
 label or action authorization. The public boundary remains in the
-[v3.51 IK dual-resolution concept](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_AXIS_DEVIATION_DUAL_RESOLUTION_PUBLIC_CONCEPT_V351.md).
+[v3.51 IK dual-resolution concept](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_AXIS_DEVIATION_DUAL_RESOLUTION_PUBLIC_CONCEPT_V351.md).
 
 Every learned or adaptive axis view retains the fixed reference axis visibly.
 Where a distribution rather than one line is justified, retain the versioned

@@ -242,10 +242,13 @@ release; semantic, attribution and publication decisions remain separate.
 
 Moving `main` currently carries cumulative V3.52 containers for
 [Layer 1](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md) and
-[Layer 2](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/README.md).
+[Layer 2](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/README.md),
+and the cumulative V3.52 container for
+[Layer 3](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/README.md).
 Their V3.51 formulas and typed Method contracts remain unchanged; the additive
-companions make observation-object, assembly, lineage and visual-projection
-boundaries easier to reconstruct. This is not yet a V3.52 tag, Release or DOI.
+companions make observation-object, assembly, lineage, projection-loss and
+visual boundaries easier to reconstruct. This is not yet a V3.52 tag, Release
+or DOI.
 
 
 > [!NOTE]

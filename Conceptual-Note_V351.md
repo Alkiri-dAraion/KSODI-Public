@@ -835,7 +835,7 @@ preserved.
 
 The underlying formulas, reference cases, naming decisions and still-open
 profile questions remain reconstructible through the
-[`IK_M2` / `AxisDev_ref` dual-resolution decision note](KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_AXIS_DEVIATION_DUAL_RESOLUTION_PUBLIC_CONCEPT_V351.md).
+[`IK_M2` / `AxisDev_ref` dual-resolution decision note](KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_AXIS_DEVIATION_DUAL_RESOLUTION_PUBLIC_CONCEPT_V351.md).
 Its governing Zoom guard remains explicit:
 
 > Die Governance-Linie ist keine vereinfachte Ersatzwahrheit, sondern eine

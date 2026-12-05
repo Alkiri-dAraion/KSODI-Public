@@ -1287,7 +1287,7 @@ It has no `target_event_id`, does not pretend to be an utterance or
 participant state and is never written back as the state of one member. Its
 technical five-coordinate completeness does not make it canonical event Z.
 
-Source: [IK window contract — derived aggregate-Z object](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md#8-derived-aggregate-z-window-object).
+Source: [IK window contract — derived aggregate-Z object](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md#8-derived-aggregate-z-window-object).
 
 ### 5.11 Two window processing orders
 
@@ -1309,7 +1309,7 @@ Window aggregation, state derivation, result derivation, `Delta`, `Delta2`,
 path length and window-to-window difference are separate operations. None may
 be substituted for another merely because their displays look similar.
 
-Source: [IK v3.51 window aggregation-order contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md).
+Source: [IK v3.51 window aggregation-order contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md).
 
 ### 5.12 Z-to-IK and relational branch boundaries
 
@@ -1403,8 +1403,8 @@ Equal scalar values do not establish equal complete Z states. None of these
 results by itself proves semantic coherence, goodness, truth, stability or a
 hidden inner state.
 
-Sources: [IK v3.51](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/KSODI_Monadic-Interaction-Coherence-IK_V351.md)
-and [v3.51 IK result contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/IK_M2_V351_RESULT_CONTRACT_V01.md).
+Sources: [IK v3.51](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/KSODI_Monadic-Interaction-Coherence-IK_V351.md)
+and [v3.51 IK result contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_V351_REFERENCE_REVIEW/IK_M2_V351_RESULT_CONTRACT_V01.md).
 
 ### 6.2 Active weighted projection: `p_IK`, `w(p_IK)` and `IK_w`
 
@@ -1455,7 +1455,7 @@ IK_M2^2 = IK_ref^2 + AxisDev_ref^2
 This is a decomposition identity and consistency check—not three independent
 votes on coherence or correctness.
 
-Source: [IK v3.51 public geometry concept](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_AXIS_DEVIATION_DUAL_RESOLUTION_PUBLIC_CONCEPT_V351.md).
+Source: [IK v3.51 public geometry concept](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_AXIS_DEVIATION_DUAL_RESOLUTION_PUBLIC_CONCEPT_V351.md).
 
 ### 6.5 `IK-Gesamtbild` / `ik_joint_evaluation_view`
 
@@ -1988,10 +1988,10 @@ empirical validation.
 | scope, architecture and shared vocabulary | Sections 0–3 | [Architecture v3.51](./KSODI-Architecture_V351.md) |
 | KSODI-Light and K/S/O/D/I | Section 4 | [KSODI-Light](./KSODI-Light/README.md) and [Layer 1](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md) |
 | complete typed Z | Section 5 | [Layer 2](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/README.md) |
-| monadic IK | Section 6 | [Layer 3](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md) |
+| monadic IK | Section 6 | [Layer 3](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/README.md) |
 | relational gate R0 | Section 7 | [Layer 4](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/README.md) |
 | dyadic IK_rel | Section 8 | [Layer 5](./KSODI-Full/Layer-5_KSODI-Dyadic-Relational-Coherence-IK_rel_V350/README.md) |
-| window aggregation | Sections 5–8 and Appendix D | [IK window contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md) |
+| window aggregation | Sections 5–8 and Appendix D | [IK window contract](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_V351_REFERENCE_REVIEW/IK_V351_WINDOW_AGGREGATION_ORDER_CONTRACT_V01.md) |
 
 The private development record retains the exhaustive 215-entry inventory,
 disposition ledger and cross-file reconciliation evidence. Those workbench
@@ -2165,7 +2165,7 @@ result-contract, implementation-companion and reference-review files.
 
 ## Appendix I — Public reconstruction and reference evidence
 
-- [IK v3.51 reference review](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/README.md)
+- [IK v3.51 reference review](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/IK_M2_V351_REFERENCE_REVIEW/README.md)
   preserves asserted calculations for scalar projections, fixed-reference
   geometry, trajectories and window order.
 - [R0 v3.51 reference review](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/R0_V351_REFERENCE_REVIEW/README.md)
