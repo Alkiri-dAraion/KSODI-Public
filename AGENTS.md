@@ -18,10 +18,11 @@ monadic KSODI-Standard-Eval v3.51 line (`K/S/O/D/I -> Z -> IK`) plus the
 published KSODI-Full Layer 4 `R_0` gate and Layer 5 `IK_rel` projection.
 Tag `v3.51`, its GitHub Release and its DOI identify the fixed current citation
 snapshot; later changes on `main` do not alter it retroactively.
-Moving `main` additionally contains the bounded V3.52 Layer-1 release
-container with unchanged V3.51 operator contracts and additive object-lineage,
-visual-reference and authoring companions. This mixed-version moving surface
-is not yet a V3.52 tag, Release or DOI snapshot.
+Moving `main` additionally contains bounded V3.52 release containers for
+Layer 1 and Layer 2. They carry the unchanged V3.51 operator and Z contracts
+and add reviewed object-lineage, typed-visual and authoring/orientation
+companions. This mixed-version moving surface is not yet a V3.52 tag, Release
+or DOI snapshot.
 Private method material for `R_geom` and `R_pace` awaits complete public review
 and infrastructure revalidation; Layer 8 remains staged research without a
 defined architecture. Cached pages may show earlier v3.3 or v3.42 states of
@@ -155,8 +156,8 @@ according to the question being answered:
 | Which longer-term hypothesis examines KSODI states as reconstructive macrostates? | [Reconstructive Macrostate Research Note](./KSODI-Reconstructive-Macrostate-Research-Note.md) | public non-canonical research hypothesis; it does not redefine `Z`, provenance schemas, operators, released layers or version allocation |
 | Where did the Hangar image come from, and where does the analogy stop? | [Hangar Origin and Analogy Companion V351](./KSODI-Hangar_Origin-and-Analogy-Companion_V351.md), then [KSODI Hangar V351](./KSODI-Hangar_V351.md) | explanatory origin and analogy boundary first; the formal Hangar note and versioned layer methods retain authority |
 | How are Layer-1 observations defined? | [Layer-1 operator entry](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md), then the linked versioned operator file | the versioned operator file is authoritative for that operator's formula, profile and applicability |
-| How is the Layer-2 state vector assembled? | [Layer-2 Z entry](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/README.md), then [State Vector Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md) | the versioned Z method controls typed assembly, complete/partial views, dynamics and downstream boundaries |
-| How may Z be stored or operationalized? | [Z Implementation Companion](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_Implementation-Companion_V351.md) | conditional public guidance; the adjacent Z method remains authoritative and no production stack is implied |
+| How is the Layer-2 state vector assembled? | [Layer-2 Z entry](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/README.md), then [State Vector Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md) | the versioned Z method controls typed assembly, complete/partial views, dynamics and downstream boundaries |
+| How may Z be stored or operationalized? | [Z Implementation Companion](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_Implementation-Companion_V351.md) | conditional public guidance; the adjacent Z method remains authoritative and no production stack is implied |
 | How is monadic IK evaluated? | [Layer-3 IK entry](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md), then [Monadic IK](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/KSODI_Monadic-Interaction-Coherence-IK_V351.md) | the versioned IK method controls weighted and fixed-reference readings, reduced projections, dynamics, windows and the relational boundary |
 | How may IK be stored or operationalized? | [IK Implementation Companion](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/KSODI_Monadic-Interaction-Coherence-IK_Implementation-Companion_V351.md) | conditional public guidance; the adjacent IK method remains authoritative and no production stack is implied |
 | How is the Layer-4 relational gate evaluated? | [Layer-4 R0 entry](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/README.md), then [R0 method](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/KSODI_Relational-Gate-R_0_V351.md) | the versioned R0 method controls pairing/constellation identity, movement comparability, drift, status, gate policy and windows |

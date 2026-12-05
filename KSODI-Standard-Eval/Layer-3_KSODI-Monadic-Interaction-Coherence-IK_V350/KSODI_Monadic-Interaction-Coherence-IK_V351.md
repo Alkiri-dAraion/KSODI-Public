@@ -14,7 +14,7 @@ pseudocode, migration and test fixtures belong in the separate companion:
 
 The complete typed-Z method remains the controlling input contract:
 
-- [`../Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md`](../Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md)
+- [`../Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md`](../Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md)
 
 ## 0. What IK is and what it does
 

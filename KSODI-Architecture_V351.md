@@ -657,7 +657,7 @@ T_B ----/          |
 - [Layer 0 - KSODI-Light](./KSODI-Light/README.md), including
   [Agent Skills and Copy-and-Paste Prompts](./KSODI-Light/agent-guidance/README.md)
 - [Layer 1 - Operators](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md)
-- [Layer 2 - State Vector Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/README.md)
+- [Layer 2 - State Vector Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/README.md)
 - [Layer 3 - Monadic Interaction Coherence IK](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md)
 - [Layer 4 - R_0 Relational Gate](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/README.md)
 - [Layer 5 - Dyadic Relational Coherence IK_rel](./KSODI-Full/Layer-5_KSODI-Dyadic-Relational-Coherence-IK_rel_V350/README.md)

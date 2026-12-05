@@ -72,7 +72,7 @@ Use the notes in this folder together with:
 - [KSODI Implementation Guardrails](../../IMPLEMENTATION_GUARDRAILS_V351.md)
 - [Operator I v3.51](../../KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/KSODI_Operator-I_Observable-Information-Impulse_V351.md)
 - [KSODI Standard-Eval README](../../KSODI-Standard-Eval/README.md)
-- [State Vector Z v3.51](../../KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md)
+- [State Vector Z v3.51](../../KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md)
 - [Relational Gate R_0 v3.51](../../KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/KSODI_Relational-Gate-R_0_V351.md)
 
 This folder is intended as a practical location for implementation guidance, not as a replacement for the canonical method definitions.

@@ -4,7 +4,7 @@ Authority: conditional implementation guidance only. The mathematical source
 of truth is
 [`KSODI_Monadic-Interaction-Coherence-IK_V351.md`](./KSODI_Monadic-Interaction-Coherence-IK_V351.md).
 Its input is the complete typed-Z contract in
-[`../Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md`](../Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md).
+[`../Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md`](../Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md).
 
 ## 1. Purpose and non-authority
 

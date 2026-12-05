@@ -92,9 +92,12 @@ package. Tag `v3.51`, its GitHub Release and version DOI
 - [`Layer-1_KSODI-Operators_V352/`](./Layer-1_KSODI-Operators_V352/README.md)
   is the moving-main V3.52 release container carrying the unchanged V3.51
   operator contracts plus additive V3.52 lineage and visual companions;
-  [`Layer-2_KSODI-State-Vector-Z_V350/`](./Layer-2_KSODI-State-Vector-Z_V350/README.md) and
-  [`Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/`](./Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md) contain the current
-  layer-based released KSODI-Standard-Eval structure;
+- [`Layer-2_KSODI-State-Vector-Z_V352/`](./Layer-2_KSODI-State-Vector-Z_V352/README.md)
+  is the moving-main V3.52 release container carrying the unchanged V3.51 Z
+  Method and implementation companion plus additive purpose, object-lineage
+  and typed-visual orientation;
+- [`Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/`](./Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md)
+  contains the current Layer-3 released KSODI-Standard-Eval structure;
 - the [IK v3.51 mathematical reference package](./Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/IK_M2_V351_REFERENCE_REVIEW/README.md)
   provides its human/machine reader, generators, exact fixtures, result
   reports and checksum manifest;
@@ -110,10 +113,10 @@ snapshot. Later Public-`main` changes do not retroactively alter either.
 ## Related folders
 
 - The fixed v3.51 tag preserves the released Layer 1–3 directory state. On
-  moving Public `main`, the Layer-1 V3.52 container carries those unchanged
-  contracts forward and adds the reviewed V3.52 companions; Layers 2 and 3
-  retain their current earlier directory markers until their own release-lift
-  decisions are completed.
+  moving Public `main`, the Layer-1 and Layer-2 V3.52 containers carry their
+  unchanged V3.51 contracts forward and add reviewed V3.52 companions. Layer 3
+  retains its current earlier directory marker until its own release-lift
+  decision is completed.
 - [`method-history-v33`](../archive/method-history-v33/README.md) preserves public 3.3 operator, state-vector,
   projection and deprecated draft material for provenance and transparency.
 - The historical v3.42 Observer assets are preserved separately under

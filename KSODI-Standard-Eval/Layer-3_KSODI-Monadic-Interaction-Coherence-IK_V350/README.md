@@ -75,7 +75,7 @@ dependency-free generators, exact fixtures, reports and checksum manifest.
 
 The active input contract is:
 
-- [`../Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md`](../Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md)
+- [`../Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md`](../Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md)
 
 ## Three reading channels
 

@@ -20,7 +20,7 @@ Read this document together with:
 - [KSODI Ethics v3.51](./Ethics_V351.md)
 - [KSODI Glossary V351](./KSODI-Glossary_V351.md)
 - [Agent Instructions](./AGENTS.md)
-- the current [Layer-2 Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md),
+- the current [Layer-2 Z](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md),
   [Layer-3 IK](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/KSODI_Monadic-Interaction-Coherence-IK_V351.md),
   [Layer-4 R0](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/KSODI_Relational-Gate-R_0_V351.md) and
   [Layer-5 IK_rel](./KSODI-Full/Layer-5_KSODI-Dyadic-Relational-Coherence-IK_rel_V350/KSODI_Dyadic-Relational-Coherence-IK_rel_V351.md) methods.

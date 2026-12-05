@@ -1101,7 +1101,7 @@ complete numeric Z_A(k_A)
 Coordinate order is not sender/receiver process order, causal sequence or a
 claim that the five observations exhaust communication.
 
-Source: [Layer-2 Z method](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md).
+Source: [Layer-2 Z method](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md).
 
 ### 5.2 Coordinate-result inputs and identity alignment
 
@@ -1122,8 +1122,8 @@ The coordinate records retain their operator-local `component_mask` where one
 exists. That mask is not the same object as Z's numeric-availability mask or a
 declared partial-coordinate set.
 
-Sources: [required coordinate records](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#22-required-coordinate-records)
-and [assembly gate](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#23-assembly-gate).
+Sources: [required coordinate records](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#22-required-coordinate-records)
+and [assembly gate](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#23-assembly-gate).
 
 ### 5.3 Typed coordinate statuses, numeric mask and completeness
 
@@ -1149,7 +1149,7 @@ not_complete
   != low-quality communication
 ```
 
-Source: [typed Z record and complete-vector boundary](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#3-typed-z-record-complete-vector-and-partial-projections).
+Source: [typed Z record and complete-vector boundary](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#3-typed-z-record-complete-vector-and-partial-projections).
 
 ### 5.4 `R_Z,A(k_A)` — primary complete typed Z record
 
@@ -1168,7 +1168,7 @@ is incomplete, provided the identity gate has succeeded. It is not a sixth
 coordinate, a participant's hidden inner state, a complete truth about
 communication or an assembly-error audit record.
 
-Source: [State Vector Z — typed Z record](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#34-typed-z-record).
+Source: [State Vector Z — typed Z record](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#34-typed-z-record).
 
 ### 5.5 `Z_A(k_A)` — conditional complete numeric projection
 
@@ -1204,7 +1204,7 @@ Different partial masks are not naively comparable. A partial Z is not
 canonical complete Z and cannot silently enter canonical IK. A reduced IK
 question requires its own separately named reduced profile.
 
-Source: [declared partial projection](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#36-declared-partial-projection).
+Source: [declared partial projection](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#36-declared-partial-projection).
 
 ### 5.7 Comparability, numeric movement and categorical status movement
 
@@ -1229,8 +1229,8 @@ to the signed source delta, active dimension/mask and metric profile. A larger
 norm is movement size—not automatically loss, error, instability, improvement
 or relational coupling.
 
-Sources: [Z comparability and source-local dynamics](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#4-comparability-and-source-local-dynamics)
-and [drift norms](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#5-drift-norms-and-interpretation).
+Sources: [Z comparability and source-local dynamics](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#4-comparability-and-source-local-dynamics)
+and [drift norms](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#5-drift-norms-and-interpretation).
 
 ### 5.8 Complete Z windows and joint aggregation
 
@@ -1251,7 +1251,7 @@ The aggregate retains exact members and exclusions, counts, denominator,
 status partitions, coverage, aggregation functions, profile/version and
 provenance. An empty opportunity set and `0/0` do not become numeric zero.
 
-Source: [Z Sigma, Hangar and coverage](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#6-sigma-sigmahangar-and-coverage).
+Source: [Z Sigma, Hangar and coverage](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#6-sigma-sigmahangar-and-coverage).
 
 ### 5.9 Point collections and Hangar views
 
@@ -1335,7 +1335,7 @@ canonical v3.51 architecture is not a serial numeric chain
 `Z -> IK -> R0`. A separately named IK-conditioned R0 transition analysis
 remains research and does not make IK an undeclared R0 operand.
 
-Source: [State Vector Z — downstream boundaries](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/KSODI_State-Vector-Z_V351.md#7-downstream-boundaries).
+Source: [State Vector Z — downstream boundaries](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/KSODI_State-Vector-Z_V351.md#7-downstream-boundaries).
 
 ### 5.13 Section-5 collision and reconstruction guard
 
@@ -1987,7 +1987,7 @@ empirical validation.
 | --- | --- | --- |
 | scope, architecture and shared vocabulary | Sections 0–3 | [Architecture v3.51](./KSODI-Architecture_V351.md) |
 | KSODI-Light and K/S/O/D/I | Section 4 | [KSODI-Light](./KSODI-Light/README.md) and [Layer 1](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md) |
-| complete typed Z | Section 5 | [Layer 2](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V350/README.md) |
+| complete typed Z | Section 5 | [Layer 2](./KSODI-Standard-Eval/Layer-2_KSODI-State-Vector-Z_V352/README.md) |
 | monadic IK | Section 6 | [Layer 3](./KSODI-Standard-Eval/Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md) |
 | relational gate R0 | Section 7 | [Layer 4](./KSODI-Full/Layer-4_KSODI-Relational-Gate-R_0_V350/README.md) |
 | dyadic IK_rel | Section 8 | [Layer 5](./KSODI-Full/Layer-5_KSODI-Dyadic-Relational-Coherence-IK_rel_V350/README.md) |

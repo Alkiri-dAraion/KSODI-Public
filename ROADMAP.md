@@ -51,6 +51,9 @@ The currently visible v3.52 investigation route includes:
 - Basic Visuals and more accessible reader views;
 - preservation of drill-down routes from a view to operands, profiles,
   statuses and evidence;
+- cumulative moving-main V3.52 containers for Layer 1 and Layer 2, carrying
+  unchanged V3.51 formulas while adding object-lineage, purpose and typed
+  visual orientation;
 - review of the post-Phase-H diagnostic record;
 - initial support for more repeatable pre-release and release review; and
 - possible layer-specific explanatory companions that retain a semantic

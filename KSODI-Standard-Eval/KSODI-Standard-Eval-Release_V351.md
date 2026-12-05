@@ -27,15 +27,15 @@ pairing and exact open-R0 handoff.
 ## Layers
 
 - [Layer 1 — Operators](./Layer-1_KSODI-Operators_V352/README.md)
-- [Layer 2 — State Vector Z](./Layer-2_KSODI-State-Vector-Z_V350/README.md)
+- [Layer 2 — State Vector Z](./Layer-2_KSODI-State-Vector-Z_V352/README.md)
 - [Layer 3 — Monadic Interaction Coherence IK](./Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V350/README.md)
 
-The fixed v3.51 tag preserves the former Layer-1 `V350` directory path. On
-moving Public `main`, the cumulative Layer-1 release container is `V352`
-because it now combines the unchanged V3.51 Method files with additive V3.52
-companions. Layer 2 and Layer 3 retain their current `V350` container markers
-until their own version-lift decisions are completed. Individual unchanged
-files retain their exact V3.51 filename markers.
+The fixed v3.51 tag preserves the former Layer-1 and Layer-2 `V350` directory
+paths. On moving Public `main`, the cumulative Layer-1 and Layer-2 release
+containers are `V352` because they combine unchanged V3.51 Method files with
+additive V3.52 companions. Layer 3 retains its current `V350` container marker
+until its own version-lift decision is completed. Individual unchanged files
+retain their exact V3.51 filename markers.
 
 Architecture overview:
 
