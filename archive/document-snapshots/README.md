@@ -20,6 +20,15 @@ was superseded by the reader-first typed-status release on 2026-08-26.
 The `monadic-ik/` subdirectory preserves the Layer-3 IK predecessor that was
 superseded by the reader-first typed-projection release on 2026-08-26.
 
+The `layer-3-ik/v352-pre-presentation-correction/` subdirectory preserves the
+moving-main Layer-3 reader and visual-reference bytes immediately before the
+bounded V3.52 selection-status, table-rendering and precision correction. It
+does not archive or supersede the active V3.51 IK Method contract.
+
+The `standard-eval-reader/v352-pre-root-reconciliation/` subdirectory
+preserves the moving-main Standard-Eval root reader immediately before its
+fixed-tag versus cumulative-main wording correction.
+
 The `relational-gate-r0/` subdirectory preserves the Layer-4 R0 method and
 README predecessors superseded by the reader-first bounded-drift release on
 2026-08-26.
