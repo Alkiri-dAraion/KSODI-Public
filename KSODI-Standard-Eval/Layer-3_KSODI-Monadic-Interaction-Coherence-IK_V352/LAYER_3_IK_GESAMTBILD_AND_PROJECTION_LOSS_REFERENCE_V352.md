@@ -17,10 +17,10 @@ part of its function, but none is treated as an exact replacement for the
 revisable, jointly navigable picture with a return route to its distinguishable
 basis.
 
-This document is a visualization reference and selection basis. Its tables
-and compact Mermaid diagrams expose required relations and GitHub rendering
-constraints. They are not yet the selected Layer-3 primary visualization or a
-prescribed dashboard.
+This document is the evidence and interpretation basis for the selected
+four-part V3.52 Layer-3 content-and-layout reference. Its tables and compact
+Mermaid diagrams expose required relations and GitHub rendering constraints.
+They are not a prescribed dashboard or a polished graphical or HTML asset.
 
 ## 2. The joint view
 
@@ -110,7 +110,7 @@ An endpoint-only or scalar-only view cannot reconstruct which operators moved.
 Phase F also compares a direct contraction with a detour between the exact
 same start and end:
 
-| Trajectory | Net displacement | Path length | `||Delta2 Z||_2` |
+| Trajectory | Net displacement | Path length | L2 norm of ordinal `Delta2 Z` |
 | --- | ---: | ---: | ---: |
 | direct contraction | `0.141421356237` | `0.141421356237` | `0` |
 | detour | `0.141421356237` | `0.282842712475` | `0.244948974278` |
@@ -155,7 +155,8 @@ Phase G holds the complete state fixed:
 
 ```text
 Z = (0.8,0.6,0.4,0.2,0.1)
-IK_M2 = 0.491934955050
+IK_M2 = sqrt(0.242)
+published reference = 0.491934955050
 ```
 
 Only the declared weighting profile changes:
@@ -170,9 +171,9 @@ Only the declared weighting profile changes:
 
 ```mermaid
 flowchart LR
-    Z["same complete Z"] --> P1["equal profile: 0.42"]
-    Z --> P2["K-peak profile: 0.61"]
-    Z --> P3["I-peak profile: 0.26"]
+    Z["same Z"] --> P1["equal: 0.42"]
+    Z --> P2["K-peak: 0.61"]
+    Z --> P3["I-peak: 0.26"]
 ```
 
 No state movement occurred. The difference belongs to the selected projection
@@ -186,13 +187,13 @@ profile-change analysis before any trajectory or alert claim.
 flowchart LR
     Z["exact Z"] --> APP["IK application"]
     APP --> RAW["full precision"]
-    RAW --> VIEW["display projection"]
+    RAW --> VIEW["display view"]
 ```
 
 | Stage | Example | May become later Method operand? |
 | --- | --- | --- |
 | complete Z | exact labelled coordinates | yes, where the Method permits |
-| mathematical result | `0.491934955050...` | yes, under its exact result identity |
+| mathematical result | exact: `sqrt(0.242)`; published reference: `0.491934955050` | yes, under its exact result identity |
 | rounded display | `0.49` | no |
 | mapped display | `49/100`, colour or screen position | no |
 
@@ -281,10 +282,10 @@ This reference does not standardize:
 Those questions remain implementation choices, empirical research or later
 versioned contracts.
 
-## 13. Open primary-visual decision
+## 13. Selected content-and-layout reference
 
-The later selected Layer-3 primary visual should combine, over one declared
-synthetic evidence bundle:
+The selected V3.52 Layer-3 content-and-layout reference combines, over one
+declared synthetic evidence bundle:
 
 ```text
 IK-Gesamtbild readings
@@ -296,8 +297,9 @@ IK-Gesamtbild readings
 
 The human/governance surface may be approachable and narrative. The
 developer/auditor surface may expose more identities, operands and precision.
-Both remain projections of the same records. The selection, exact layout,
-graphic form and any polished asset remain open for Anne's review.
+Both remain projections of the same records. The four-part content and panel
+order are selected; the polished graphical or HTML implementation remains
+open.
 
 ## 14. Exact evidence anchors
 

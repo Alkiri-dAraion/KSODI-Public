@@ -2,10 +2,11 @@
 
 ## 1. Purpose
 
-This candidate turns the V3.52 Layer-3 visual contract into one coherent
-four-part reading surface. It uses exact synthetic V3.51 reference cases and
-keeps every compact mark connected to complete labelled Z, profile identity,
-full precision and evidence provenance.
+This selected V3.52 content-and-layout reference turns the Layer-3 visual
+contract into one coherent four-part reading surface. It uses exact synthetic
+V3.51 reference cases and keeps every compact mark connected to complete
+labelled Z, profile identity, full precision and evidence provenance. A later
+graphical or HTML implementation remains open.
 
 The four panels answer different questions:
 
@@ -51,7 +52,7 @@ flowchart LR
     A --> V
 ```
 
-| Reading | Role | Full-precision reference value |
+| Reading | Role | Published reference value (12 decimal places) |
 | --- | --- | ---: |
 | `IK_w` | primary active weighted projection | `0.200000000000` |
 | `IK_M2` | primary normalized complete-state magnitude | `0.447213595500` |
@@ -74,9 +75,9 @@ coordinate produced the state?
 
 ```mermaid
 flowchart LR
-    K["G_K_ONLY<br/>1,0,0,0,0"] --> B["same visible bundle"]
-    I["G_I_ONLY<br/>0,0,0,0,1"] --> B
-    B --> V["0.20 / 0.447214<br/>0.20 / 0.40"]
+    K["G_K_ONLY state<br/>Z = 1,0,0,0,0"] --> B["same visible bundle<br/>four IK readings"]
+    I["G_I_ONLY state<br/>Z = 0,0,0,0,1"] --> B
+    B --> V["identical compact view<br/>0.20 / 0.447214<br/>0.20 / 0.40"]
 ```
 
 | State | `IK_w` equal profile | `IK_M2` | `IK_ref` | `AxisDev_ref` |
@@ -103,7 +104,7 @@ flowchart LR
     S --> D2["F05 detour<br/>middle"] --> E
 ```
 
-| Trajectory | Middle state | Net displacement | Path length | `||Delta2 Z||_2` |
+| Trajectory | Middle state | Net displacement | Path length | L2 norm of ordinal `Delta2 Z` |
 | --- | --- | ---: | ---: | ---: |
 | `F04` direct | `(0.75,0.8,0.5,0.2,0.25)` | `0.141421356237` | `0.141421356237` | `0` |
 | `F05` detour | `(0.7,0.9,0.5,0.2,0.2)` | `0.141421356237` | `0.282842712475` | `0.244948974278` |
@@ -150,12 +151,12 @@ changed.”
 Every panel ends in the same reconstruction route:
 
 ```mermaid
-flowchart LR
-    V["panel mark"] --> R["result IDs"]
-    R --> A["IK application"]
-    A --> Z["exact Z revision"]
-    Z --> O["operator results"]
-    O --> E["admitted evidence"]
+flowchart TD
+    V["panel / policy"] --> R["IDs / precision"]
+    R --> A["IK / profile / geometry"]
+    A --> Z["Z / coordinates"]
+    Z --> O["operators / statuses"]
+    O --> E["evidence / loss"]
 ```
 
 The drill-down preserves:
@@ -200,11 +201,11 @@ For a later graphical or HTML rendering:
 
 ## 10. Selection boundary
 
-This is a content-and-layout candidate for the V3.52 Layer-3 primary visual.
-It does not prescribe a dashboard framework, CSS theme, chart library,
-database or permanent product UI. A polished asset may later implement this
-contract for an approachable research surface and a technical/governance
-surface without changing the underlying Method results.
+This is the selected content-and-layout reference for the V3.52 Layer-3
+primary visual. It does not prescribe a dashboard framework, CSS theme, chart
+library, database or permanent product UI. A polished graphical or HTML asset
+may later implement this contract for an approachable research surface and a
+technical/governance surface without changing the underlying Method results.
 
 ## 11. Evidence anchors
 
