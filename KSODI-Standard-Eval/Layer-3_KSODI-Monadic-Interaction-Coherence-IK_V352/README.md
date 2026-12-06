@@ -1,5 +1,29 @@
 # Layer 3 — KSODI Monadic Interaction Coherence (`IK`)
 
+Layer 3 helps a person read a five-part observation without mistaking one
+compact number for the observation itself. Earlier layers ask separate
+questions about observable context, structure, grounding and reference,
+distinguishability and information. Layer 2 retains their typed results
+together as one complete state called Z.
+
+Layer 3 places several coordinated views over that same state. They show where
+it lies under a declared weighting, how large the complete state is and how its
+coordinate pattern differs from a fixed reference. Used together, the views
+help people working in communication, education, law, governance or audit ask:
+
+- What pattern is visible under the declared question?
+- Which distinguishable parts form that pattern?
+- Which differences disappear in a compact summary?
+- Can the view return to the complete state, its sources and evidence?
+
+KSODI calls this **monadic interaction coherence** because the layer asks
+whether the observations and projections of one identified line can be read
+as a reconstructible whole without erasing their differences. Coherence here
+does not declare a person, text or decision true, good, logical, harmonious or
+internally consistent in the everyday sense. It asks how the declared
+observation hangs together, under which profile, and where a summary ceases to
+distinguish what matters.
+
 Layer 3 derives several bounded readings from one complete, source-attributed,
 typed Z state. It helps a reader inspect where that state lies under a declared
 projection, how large the complete state is and how far its coordinate shape
@@ -76,8 +100,9 @@ V3.52 release container.
   makes static collision, trajectory loss, profile sensitivity and the reverse
   route to full-precision Z visible through selected V3.51 fixtures.
 - [Layer 3 Four-Part IK Visual Reference V3.52](./LAYER_3_FOUR_PART_IK_VISUAL_REFERENCE_V352.md) —
-  proposes one shared 2x2 reading surface for Gesamtbild, collision, path and
-  profile change with a common return route to Z and evidence.
+  provides the selected shared 2x2 content-and-layout reference for
+  Gesamtbild, collision, path and profile change with a common return route to
+  Z and evidence.
 
 The additive files explain and preserve the existing Method. They do not
 change an IK formula, profile, denominator, status, comparison rule, window
@@ -138,15 +163,14 @@ identity and provenance therefore remain part of the reconstruction route.
 The frozen V3.51 reference package supplies exact synthetic examples rather
 than relying only on verbal warnings.
 
-## Visualization status in V3.52 preparation
+## Visualization route in V3.52
 
 The additive projection-loss reference provides the visual contract, exact
 example tables and small Mermaid explanation diagrams. The four-part visual
-reference now turns that contract into a coherent 2x2 content-and-layout
-candidate. Neither file is automatically the selected Layer-3 primary visual.
-
-Selection remains a separate human decision. The candidate makes four related
-views jointly navigable over one declared synthetic evidence bundle:
+reference is the selected V3.52 Layer-3 content-and-layout reference. A
+graphical or HTML implementation remains open. The selected composition makes
+four related views jointly navigable over one declared synthetic evidence
+bundle:
 
 1. the three primary IK readings and the derived `IK_ref` locator;
 2. at least one collision where the visible projection agrees but complete Z
