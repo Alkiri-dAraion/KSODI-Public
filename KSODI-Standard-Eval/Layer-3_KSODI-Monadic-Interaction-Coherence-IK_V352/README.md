@@ -56,6 +56,25 @@ confirmation: under the fixed V3.51 geometry,
 IK_M2^2 = IK_ref^2 + AxisDev_ref^2
 ```
 
+### What the Hammer example shows at Layer 3
+
+Two speakers can each say “Hammer!” in the same room. Which occurrence did we
+observe, and what evidence supported each possible reference at the time? The
+evidence may identify the occurrence while leaving its reference open. A
+position in a semantic-space drawing or a similarity reported by an embedding
+model supplies no IK coordinate of its own.
+
+Layer 3 asks a different question. Given one source-attributed Z record with
+five numeric coordinates and valid identities and profiles, which distinctions
+survive a selected IK reading? Two different labelled states can yield the same
+number. Even the three primary readings together can conceal which coordinate
+differed.
+
+The return path uses the recorded links from the view to the profile,
+full-precision result, labelled Z and admitted evidence. Where that evidence is
+unavailable, the record identifies the limit. A later clarification receives
+its own record and cutoff.
+
 ### Why the name `IK-Gesamtbild` remains German
 
 Anne selected **IK-Gesamtbild** during the V3.51 method review as the
