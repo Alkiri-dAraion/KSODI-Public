@@ -36,3 +36,13 @@ source text rather than rewritten historical claims.
   - original public commit: `6c0f2212aec09c3db4ccd8dfe73db8d4c913b204`
   - original blob: `c2953c278d97156e124603447debdb5b6160cda1`
   - historical snapshot only; no change to the fixed v3.51 release.
+
+
+## Pre-v3.52 research journey framing
+
+- [`README_pre-v352-research-journey-framing.md`](./README_pre-v352-research-journey-framing.md)
+  preserves the moving-main root README before the research-journey framing
+  and the first-person clarification of the Inter/Bridge research perspective.
+  - original public commit: `ef5e64354c8ff538b59815596b14dcd6d066f09f`
+  - original blob: `33b6198e265637d1963cd7bb14caabf0e321fd25`
+  - historical snapshot only; no change to the fixed v3.51 release.

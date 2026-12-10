@@ -40,6 +40,12 @@ Human readers: begin with
 here for the public overview. AI agents use `AGENTS.md` as their preflight and
 need only a short README overflight before following the same reading route.
 
+We regard the KSODI Project as an open-ended research journey into the foundations of communication and interaction between distinguishable entities. Our aim is to better understand communication and interaction, to make them more intelligible and their observable structures more tangible.
+
+Our research draws on diverse disciplinary perspectives, sources accessible to the team, extensive practical experience, empirical observations and exploratory experimentation.
+
+KSODI tries to provide a structured, testable and evolving foundation for this journey. More about its origins, contributing perspectives and development context can be found in [About KSODI](./ABOUT.md).
+
 > [!TIP]
 > **At a glance**
 >
@@ -72,7 +78,7 @@ need only a short README overflight before following the same reading route.
 
 ## Inter. Bridge. Over time.
 
-**KSODI is an attempt to characterize interactive connectability: possibilities for connection in interaction.**
+**From our research perspective, we see KSODI as an attempt to characterize interactive connectability: possibilities for connection in interaction.**
 
 The KSODI Project investigates how such possibilities arise, become observable, remain unused, or are realized between distinguishable entities over time, particularly in human–machine interaction.
 
