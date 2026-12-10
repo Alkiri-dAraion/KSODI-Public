@@ -46,3 +46,13 @@ source text rather than rewritten historical claims.
   - original public commit: `ef5e64354c8ff538b59815596b14dcd6d066f09f`
   - original blob: `33b6198e265637d1963cd7bb14caabf0e321fd25`
   - historical snapshot only; no change to the fixed v3.51 release.
+
+
+## Pre-v3.52 specialist invitation
+
+- [`README_pre-v352-specialist-invitation.md`](./README_pre-v352-specialist-invitation.md)
+  preserves the root README immediately before the explicit invitation to
+  subject-matter specialists in At a glance.
+  - original public commit: `a2eb84a123f1a9ed2f384dd86165cba70a242010`
+  - original blob: `d6d672e9a5c761cdbba22b49fe8ce4ba83f2a41b`
+  - historical snapshot only; no change to Method or fixed release.

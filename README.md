@@ -67,9 +67,9 @@ KSODI tries to provide a structured, testable and evolving foundation for this j
 >
 > KSODI does not predefine one universal evaluation for every field. It
 > provides a shared baseline architecture for building and testing
-> question-specific evaluation instruments. Subject-matter specialists
-> identify the relevant questions and help define and test admissible operator
-> profiles, references and expected distinctions. KSODI supplies the
+> question-specific evaluation instruments. Subject-matter specialists are invited to help
+> identify relevant questions and to contribute to the definition and testing of
+> admissible operator profiles, references and expected distinctions. KSODI supplies the
 > reconstructible observation, typed-result, trajectory and provenance
 > framework; each field-specific instantiation retains its own evidence and
 > validation burden. The current reference evaluations demonstrate how such
