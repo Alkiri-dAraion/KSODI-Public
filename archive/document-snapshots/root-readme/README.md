@@ -26,3 +26,13 @@ source text rather than rewritten historical claims.
   analogy, matrix and typed-R0 reconciliation.
   - SHA-256:
     `fb749ca178097e4a952b9ef43439381da6aeca39c89f11f5fa499ca03139147f`
+
+
+## Pre-v3.52 cross-method research orientation
+
+- [`README_pre-v352-inter-bridge-orientation.md`](./README_pre-v352-inter-bridge-orientation.md)
+  preserves the moving-main root README before the additive *Inter. Bridge.
+  Over time.* research-orientation section and cross-method figure.
+  - original public commit: `6c0f2212aec09c3db4ccd8dfe73db8d4c913b204`
+  - original blob: `c2953c278d97156e124603447debdb5b6160cda1`
+  - historical snapshot only; no change to the fixed v3.51 release.

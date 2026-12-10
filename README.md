@@ -70,6 +70,22 @@ need only a short README overflight before following the same reading route.
 > an instrument can be constructed and functionally checked; they do not
 > validate every later instantiation.
 
+## Inter. Bridge. Over time.
+
+**KSODI is an attempt to characterize interactive connectability: possibilities for connection in interaction.**
+
+The KSODI Project investigates how such possibilities arise, become observable, remain unused, or are realized between distinguishable entities over time, particularly in human–machine interaction.
+
+Connection does not imply cooperation, agreement, shared intention, or successful continuation. KSODI investigates observable and reconstructible relations without assuming identical cognition or claiming access to hidden internal states.
+
+Its research orientation is recursive: moving between observation scales, perspectives and specialized methods, examining what becomes distinguishable, what may be lost, and what remains reconstructible.
+
+Mathematical operationalization serves this inquiry without exhaustively delimiting it. The current KSODI Method provides a bounded observational foundation for investigating these broader questions.
+
+![KSODI cross-method orientation: question-led navigation across observation scales and specialist methods](./assets/ksodi-cross-method-orientation-v352.svg)
+
+*Conceptual orientation, not a new layer map or measurement. The examples of specialist methods retain their own objects, evidence requirements and validation criteria. The selected observation resolution and reconstruction route follow the question.*
+
 ## Choose your reading depth
 
 This README keeps its long-form overview, images, analogies and selection
@@ -77,7 +93,7 @@ matrices. You do not need to read it linearly before choosing a useful route.
 
 | Time or question | Suggested route |
 | --- | --- |
-| About one minute: what is this? | Read this `At a glance` block, then [Why KSODI Exists](#why-ksodi-exists). |
+| About one minute: what is this? | Read the `At a glance` block, [Inter. Bridge. Over time.](#inter-bridge-over-time), then [Why KSODI Exists](#why-ksodi-exists). |
 | I first want to understand the five operator questions | Use the [Layer-1 operator overview](./KSODI-Standard-Eval/Layer-1_KSODI-Operators_V352/README.md), then open only the operator methods relevant to your question. |
 | I want a usable reflection aid | Start with [KSODI-Light](./KSODI-Light/README.md); its approximate `0–5` guidance is not formal Observer measurement. |
 | I need to select the right formal scope | Use [START_HERE](./START_HERE.md), then [WHICH_KSODI](./WHICH_KSODI.md). |
