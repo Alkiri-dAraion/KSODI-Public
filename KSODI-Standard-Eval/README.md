@@ -1,12 +1,23 @@
 # KSODI Standard-Eval
 
+Two people in the same room say the same word: **“Hammer!”** One may be asking
+for a tool. The other may be using the German exclamation to mean “Amazing!”
+What could an observer tell at that moment? What becomes clearer only after
+someone speaks again?
+
+Standard-Eval keeps each attributable contribution connected to the evidence
+available for the declared question and cutoff. This lets a reader inspect
+what a later summary or projection preserves, which differences it hides and
+where the reconstruction route ends.
+
 ## Public orientation note
 
 This folder contains the Public-`main` KSODI Standard-Eval materials for
 structured monadic observation, implementation-oriented review, discussion
-and version traceability. The fixed tagged v3.51 release contains the
-cumulative files described here; `v3.5.0` remains the earlier fixed citation
-snapshot.
+and version traceability. Public `main` contains the cumulative V3.52
+containers and navigation described in this moving reader. The fixed tagged
+v3.51 release remains the released Standard-Eval citation snapshot;
+`v3.5.0` remains the earlier fixed citation snapshot.
 
 The shared structural and method boundary with KSODI-Full is documented in
 the root
@@ -41,6 +52,80 @@ Standard-Eval focuses on:
 - monadic IK readings and reconstructible joint views;
 - source-local movement, window and comparison diagnostics.
 
+## What is actually being observed?
+
+Standard-Eval does not assign a person, organisation or model a hidden place
+inside a semantic map. It observes one declared, source-attributed
+contribution or event through the evidence that is admitted for a stated
+question. It then keeps the resulting operator applications, typed state and
+projections connected to that observation basis.
+
+The word **“Hammer”** gives a compact example. In one contribution it may
+refer to a tool. In another it may express admiration. `Werkstatt` may name an
+actual workshop or a music venue in which a craftsperson happens to repair
+something with a hammer. OCR can correctly extract the visible word without
+settling which occurrence, entity or referent is meant. A later contribution
+may narrow, connect or revise the supported readings, but it does not rewrite
+the earlier event or move later evidence into an earlier cutoff.
+
+This is why KSODI sometimes uses a **semantic-space analogy**. Possible
+references, question-relative target regions and reconstruction paths can be
+drawn as areas and routes across time. The drawing is an explanatory aid, not
+a calibrated geometry of meaning. Its circles, distances and paths are not
+KSODI scores, LLM hidden states, universal embedding coordinates or evidence
+that two participants hold identical meanings. Equal-looking endpoints may
+retain different sources, evidence, paths and correction histories.
+
+For V3.52, the practical requirement is preservation rather than a new
+semantic-space calculation. A result or visual mark must retain a route to:
+
+```text
+native occurrence and exact carrier
+  -> declared observed unit and evidence cutoff
+  -> admitted evidence, exclusions and instrument transformations
+  -> K / S / O / D / I applications and typed results
+  -> complete Z and bounded IK readings
+  -> selected view, simplification and known loss
+```
+
+A canonical numeric IK reading requires five eligible numeric coordinates and
+valid linked identities and profiles. If a required observation is unavailable,
+the record keeps its applicable typed status and reason instead of manufacturing
+a number. The return path is bounded by the evidence that remains available and
+admissible under the declared access, purpose and retention conditions; it does
+not require indefinite preservation of every raw carrier.
+
+The root
+[Observation Data and Lineage Model V3.52](../KSODI-Observation-Data-and-Lineage-Model_V352.md)
+defines this logical boundary in more detail. It does not require one database
+technology or claim that reconstruction recovers an inaccessible internal
+state.
+
+The bounded
+[Hammer two-occurrence explanation](./STANDARD_EVAL_HAMMER_TWO_OCCURRENCES_V352.md)
+shows the same visible word arising as two attributable events with different
+reference candidates, receiver and Observer questions, later reference reports
+and non-overwritten earlier records. It also distinguishes the preferred
+sender-side `K → S → O → D → I` formation movement from iterative
+receiver/Observer reconstruction `I → D → O → S → K` without treating either
+as a mandatory operator-evaluation or cognitive execution order.
+
+## Reading Standard-Eval in professional practice
+
+The same retained record supports different questions without making those
+questions equivalent:
+
+| Reader | First questions | What must remain visible | What Standard-Eval does not decide |
+| --- | --- | --- | --- |
+| developer or system architect | Which object is evaluated, which schema/profile applies and which transformation produced this result? | stable occurrence, carrier, observed-unit, application and result identities; typed non-results; full precision; versioned instruments; reverse provenance | production architecture, semantic truth, domain validity or permission to replace complete records with a display value |
+| governance administrator | What purpose, system boundary, evidence cutoff and decision context govern this view? | declared question, roles, coverage, exclusions, uncertainty, profile, projection loss and accountable human decision point | whether a person, organisation or model is good, compliant, aligned or suitable for an action |
+| information-security officer | Which source, transformation and access path could affect integrity, confidentiality or availability of the observation? | source and revision identity, instrument/run identity, access boundary, processing failure, unknown status, tamper-relevant provenance and retained drill-down | a threat finding, security certification, attack attribution or automated response authorization |
+| data-protection officer | Which material is necessary for the declared purpose, who or what can remain identifiable, and which derived records persist? | purpose and evidence scope, source attribution, linkability, access and retention boundary, sanitization/deletion events, embeddings and other derived data, known reconstruction limits | legal compliance, lawful basis, proportionality or a data-subject decision merely from a KSODI result |
+
+These are reading and governance questions, not extra KSODI operators. Legal,
+security and domain decisions remain with the applicable specialists and
+authorized human process. Observation does not itself authorize intervention.
+
 In the current v3.51 direction, monadic interaction coherence is not
 relational coherence or resonance. The
 complete monadic Standard-Eval line is `K/S/O/D/I -> Z -> IK`; Standard-Eval
@@ -57,6 +142,23 @@ are not part of Standard-Eval.
 
 The current method line distinguishes monadic observation layers from dyadic
 and n-adic relational observation layers.
+
+Across that layered line, KSODI can also serve as a recurring set of questions
+for moving **vertically** between wider patterns and attributable details, and
+**horizontally** between specialist perspectives, evidence sources and
+instruments. A Macro pattern may motivate inspection of one Micro contribution;
+a newly distinguished detail may change the wider question. Other methods may
+supply necessary evidence, challenge a KSODI reconstruction or answer the
+domain question more adequately. This cross-cutting orientation does not turn
+KSODI into a universal metric or make different methods, objects and validation
+requirements interchangeable.
+
+![KSODI cross-method orientation across specialist methods and observation scales](../assets/ksodi-cross-method-orientation-v352.svg)
+
+*The same cross-method orientation viewed from Standard-Eval: question-led
+observation may move across resolutions and specialist methods without merging
+their objects, evidence or validation requirements. This is a conceptual
+orientation, not a new layer map or measurement.*
 
 This distinction matters for agentic systems: a human-machine, agent-agent or
 n-agent interaction may look active or even resonant while still lacking

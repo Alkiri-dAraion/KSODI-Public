@@ -27,6 +27,67 @@ The first worked examples may use linguistic contributions available in text
 form. That is an example scope, not a restriction of KSODI to text, LLMs or one
 application domain.
 
+### Semantic space as a bounded reconstruction analogy
+
+The phrase *semantic space* is useful here only when its boundary is explicit.
+It can help a reader picture several possible references, question-relative
+target regions and reconstruction routes becoming more or less supportable as
+new attributable contributions arrive. It does not name one universal
+Euclidean language space, reveal a participant's inner state or turn visual
+distance into a KSODI measurement.
+
+Consider a nightclub called `Werkstatt`, where a craftsperson is working with a
+physical hammer. Two people may each say **“Hammer!”**: one occurrence may
+refer to the tool, while another may use the German colloquial expression of
+admiration. OCR may correctly extract the token while leaving the occurrence,
+referent, entity role and utterance function open. A later contribution such
+as “I mean the tool” can support a new reference assignment or revision. It
+does not, by itself, prove whether the earlier utterance was a request, warning
+or another speech act. That later evidence does not change the earlier
+occurrence, prove what every participant previously meant or become available
+at the earlier evidence cutoff.
+
+An explanatory image may therefore show time-directed paths through several
+possible target regions. Such paths are reconstructions from declared
+evidence, not recovered hidden mental trajectories. A meeting, overlap or
+common endpoint in the image represents at most a supported relation under a
+declared bridge or comparison rule. It does not merge sources or prove
+identical meaning. Likewise, a detour can reflect clarification or repair
+rather than error, and equal-looking endpoints can retain different evidence,
+paths and correction histories.
+
+For implementation and governance, the required object is not the drawing
+itself but its return path:
+
+```text
+visible sign or carrier
+  -> attributable occurrence and declared observed unit
+  -> evidence available at the cutoff
+  -> proposed, admitted or explicitly open reference assignment
+  -> separately declared method application and its applicable typed result
+  -> later view with declared simplification and loss
+```
+
+Embeddings, graphs or model-assisted interpretations may support a separately
+declared instrument step. Their coordinates and similarities belong to that
+instrument and version. They do not automatically identify semantic entities,
+settle intention or become KSODI operators. Deterministic checks can preserve
+types, exact comparisons and provenance, but repeated deterministic processing
+does not validate a mistaken semantic assignment.
+
+The planned V3.52 target-space visual should illustrate these distinctions.
+The textual identity, cutoff and provenance contract remains controlling if a
+visual simplifies or omits them.
+
+The separately prepared
+**[Hammer two-occurrence explanation](./KSODI-Standard-Eval/STANDARD_EVAL_HAMMER_TWO_OCCURRENCES_V352.md)**
+provides one bounded implementation of this route: matching word forms remain
+distinct attributable occurrences; sender-side, receiver-side and Observer
+questions remain distinct; later explicit reports support reference relations
+without rewriting the earlier records. The link becomes valid only when both
+files are mounted together in the reviewed Public package. Their Public
+placement remains subject to the same separate human review.
+
 ## 2. Why the observed object is easy to miss
 
 Interaction happens in time. A contribution, signal, movement or other event
