@@ -240,6 +240,11 @@ Layer 3 controls the formulas and interpretation. No scalar, magnitude,
 deviation or visualization replaces Z. Reduced projections require separately
 named profiles.
 
+The Layer-3 [typed record matrix and retention reference](../Layer-3_KSODI-Monadic-Interaction-Coherence-IK_V352/LAYER_3_TYPED_RECORD_MATRIX_AND_RETENTION_REFERENCE_V352.md)
+shows one additive table-shaped view over several exact typed Z records. The
+view does not change Z completeness, convert typed non-results to zero or
+authorize source remeasurement after the native carrier is unavailable.
+
 ## Governing public anchors
 
 - [Layer-1 entry and additive lineage seam](../Layer-1_KSODI-Operators_V352/README.md)

@@ -303,6 +303,7 @@ open.
 
 ## 14. Exact evidence anchors
 
+- [Typed record matrix and retention reference](./LAYER_3_TYPED_RECORD_MATRIX_AND_RETENTION_REFERENCE_V352.md)
 - [Phase C — equal magnitude, different axial position](./IK_M2_V351_REFERENCE_REVIEW/PHASE_C_EQUAL_MAGNITUDE_DIFFERENT_AXIS_RESULTS.md)
 - [Phase E — equal-size perturbations](./IK_M2_V351_REFERENCE_REVIEW/PHASE_E_EQUAL_SIZE_PERTURBATION_RESULTS.md)
 - [Phase F — monadic trajectories](./IK_M2_V351_REFERENCE_REVIEW/PHASE_F_MONADIC_TRAJECTORY_RESULTS.md)

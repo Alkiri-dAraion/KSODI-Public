@@ -122,6 +122,10 @@ V3.52 release container.
   provides the selected shared 2x2 content-and-layout reference for
   Gesamtbild, collision, path and profile change with a common return route to
   Z and evidence.
+- [Layer 3 Typed Record Matrix and Retention Reference V3.52](./LAYER_3_TYPED_RECORD_MATRIX_AND_RETENTION_REFERENCE_V352.md) —
+  shows how the existing typed records may be arranged over events, Sclices
+  and time without becoming a new measurement, and bounds derived-record use
+  when the native language source is no longer retained.
 
 The additive files explain and preserve the existing Method. They do not
 change an IK formula, profile, denominator, status, comparison rule, window
@@ -267,6 +271,11 @@ remain V3.60 research. They are not silently introduced as V3.52 formulas.
 
 Raw mathematical result, numeric policy, display value and interpretation are
 different objects.
+
+The typed-record matrix reference adds one implementation-shaped view over
+these same objects. It does not make a matrix, table cell or retained derived
+record a new IK operand. Its small pseudocode and deterministic checks test
+record propagation and representation only.
 
 ## Governing public anchors
 
