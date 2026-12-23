@@ -86,6 +86,13 @@ Cross-model agreement is not a vote on truth. Findings are reconciled against
 the current method sources, evidence, version and authority boundary and are
 classified as blocking, non-blocking, Future Work or not adopted.
 
+At meaningful transitions, a model context may also leave a separately
+attributed, human-reviewed message in
+[Messages from KSODI's Hybrid Model Team](./KSODI_HYBRID_TEAM_MODEL_MESSAGES.md).
+These messages preserve collaboration history and voice. They are not shared
+model memory, evidence of persistent machine identity or validation of the
+KSODI Method.
+
 ## From human intuition to reconstructible shared language
 
 Some KSODI distinctions were present in human practical or spatial intuition

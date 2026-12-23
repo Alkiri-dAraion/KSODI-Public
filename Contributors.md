@@ -176,6 +176,10 @@ and human contributors.
 
 The detailed supervision, review and release process is described in
 [Human–AI Research Process](./HUMAN_AI_RESEARCH_PROCESS.md).
+Separately attributed messages written by model contexts at meaningful
+transitions are preserved in
+[Messages from KSODI's Hybrid Model Team](./KSODI_HYBRID_TEAM_MODEL_MESSAGES.md).
+They are collaboration history, not Method evidence or human authorship.
 
 ### Why we use relational names
 
