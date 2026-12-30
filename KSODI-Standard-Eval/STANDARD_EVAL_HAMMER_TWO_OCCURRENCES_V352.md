@@ -26,62 +26,78 @@ without, by themselves, proving whether the earlier utterance function was a
 request, admiration, warning or something else. They do not change the earlier
 occurrences or make the later evidence available at the earlier cutoff.
 
-## 2. Primary Mermaid candidate
+## 2. One scene, two evidence cutoffs
+
+### At t1 · What can we ask?
+
+Read down from the scene at `t0` to the two utterances at `t1`.
+The bottom row gives three questions we can ask with the evidence so far.
 
 ```mermaid
-flowchart LR
-    subgraph T0["t0 · declared scene"]
-        V["nightclub<br/>named Werkstatt"]
-        J["repair task<br/>open toolbox"]
-        P["woman<br/>walking past"]
-    end
+---
+config:
+  htmlLabels: false
+  flowchart:
+    padding: 26
+    nodeSpacing: 40
+    rankSpacing: 48
+---
+flowchart TB
+    J["Repair task<br/>Open toolbox"]
+    V["Nightclub named<br/>Werkstatt"]
+    P["Woman<br/>walking past"]
+    UM["U-M · Fitter<br/>to apprentice<br/>“Hammer!”"]
+    UL["U-L · Apprentice<br/>“Hammer!”"]
 
-    subgraph T1["t1 · two attributable occurrences"]
-        UM["U-M<br/>fitter → apprentice<br/>Hammer!"]
-        UL["U-L<br/>apprentice<br/>Hammer!"]
-    end
-
-    subgraph Q1["questions at cutoff t1"]
-        QR["receiver question<br/>tool requested?"]
-        QO["Observer question<br/>supported referents?"]
-        QS["sender-side candidates<br/>referent?<br/>utterance function?"]
-    end
-
-    subgraph T2["t2 · later attributable evidence"]
-        EM["fitter<br/>the toolbox one"]
-        EL["apprentice<br/>the woman"]
-    end
-
-    subgraph R2["linked reconstruction"]
-        RM["U-M<br/>reported referent<br/>tool · t2"]
-        RL["U-L<br/>reported referent<br/>woman · t2"]
-        H["earlier U-M / U-L<br/>remain distinct"]
-    end
-
+    J --> UM
     V --> UM
     V --> UL
-    J --> UM
-    P -.->|visible cue only| UL
+    P -.->|Cue only| UL
+
+    QR["Receiver<br/>Is this a request<br/>for a tool?"]
+    QO["Observer<br/>Which referents<br/>have support?"]
+    QS["Sender side<br/>Possible referent<br/>and function?"]
     UM --> QR
     UM --> QO
     UL --> QO
     UM -.-> QS
     UL -.-> QS
-    UM --> EM
-    UL --> EL
-    EM --> RM
-    EL --> RL
-    UM --> H
-    UL --> H
 
     classDef fitter fill:#dff3ef,stroke:#167c70,color:#102a27;
     classDef apprentice fill:#f0e2f2,stroke:#7a267d,color:#321334;
     classDef question fill:#fff4d6,stroke:#a77b14,color:#35280b;
-    classDef record fill:#e8edf5,stroke:#405a78,color:#172332;
+    class UM fitter;
+    class UL apprentice;
+    class QR,QO,QS question;
+```
+
+### At t2 · What do the speakers add?
+
+Start with the same two occurrences at `t1`. Each column links one later
+statement to a revised reading. The two original records remain distinct
+and unchanged. The later statements were unavailable at the first cutoff.
+
+```mermaid
+---
+config:
+  htmlLabels: false
+  flowchart:
+    padding: 26
+    nodeSpacing: 40
+    rankSpacing: 48
+---
+flowchart TB
+    UM["U-M · Fitter<br/>to apprentice<br/>“Hammer!”"]
+    UL["U-L · Apprentice<br/>“Hammer!”"]
+    UM --> EM["Fitter · t2<br/>“The one from<br/>the toolbox”"]
+    UL --> EL["Apprentice · t2<br/>“I meant the<br/>woman”"]
+    EM --> RM["U-M · t2 reading<br/>Reported referent<br/>Tool"]
+    EL --> RL["U-L · t2 reading<br/>Reported referent<br/>Woman"]
+
+    classDef fitter fill:#dff3ef,stroke:#167c70,color:#102a27;
+    classDef apprentice fill:#f0e2f2,stroke:#7a267d,color:#321334;
     class UM,EM,RM fitter;
     class UL,EL,RL apprentice;
-    class QR,QO,QS question;
-    class H record;
 ```
 
 ### How to read the figure
@@ -114,12 +130,22 @@ that operator values are consumed one after another.
 ### Sender-side formation view
 
 ```mermaid
-flowchart LR
-    K["K<br/>scene and purpose"] --> S["S<br/>form and arrangement"]
-    S --> O["O<br/>candidate reference"]
-    O --> D["D<br/>distinguishable expression"]
-    D --> I["I<br/>externalized contribution"]
-    I -.->|new response may reopen the frame| K
+---
+config:
+  htmlLabels: false
+  flowchart:
+    padding: 26
+    nodeSpacing: 40
+    rankSpacing: 48
+---
+flowchart TB
+    K["K<br/>Scene and purpose"]
+    S["S<br/>Form and<br/>arrangement"]
+    O["O<br/>Candidate reference"]
+    D["D<br/>Distinguishable<br/>expression"]
+    I["I<br/>Externalized<br/>contribution"]
+    K --> S --> O --> D --> I
+    I -.->|A response may<br/>reopen the frame| K
 ```
 
 `K → S → O → D → I` asks how an attributable contribution can be formed from
@@ -130,13 +156,24 @@ steps or that the Method must calculate the operators in this order.
 ### Receiver/Observer reconstruction view
 
 ```mermaid
-flowchart LR
-    I["I<br/>available signal or contribution"] --> D["D<br/>distinguishable here?"]
-    D --> O["O<br/>what can it refer to?"]
-    O --> S["S<br/>how is it structured?"]
-    S --> K["K<br/>which context changes the reading?"]
-    K -.->|changed frame creates a new impulse| I
-    D -.->|no adequate trace| N["observation-route boundary<br/>reference may remain open"]
+---
+config:
+  htmlLabels: false
+  flowchart:
+    padding: 26
+    nodeSpacing: 40
+    rankSpacing: 48
+---
+flowchart TB
+    I["I<br/>Available signal<br/>or contribution"]
+    D["D<br/>What can we<br/>distinguish here?"]
+    O["O<br/>What could it<br/>refer to?"]
+    S["S<br/>How is it<br/>structured?"]
+    K["K<br/>Which context<br/>changes the reading?"]
+    N["Observation limit<br/>Reference may<br/>remain open"]
+    I --> D --> O --> S --> K
+    K -.->|A changed frame<br/>creates a new impulse| I
+    D -.->|No adequate trace| N
 ```
 
 `I → D → O → S → K` starts from what reached the declared observation space.
@@ -186,8 +223,8 @@ word `Hammer`.
 
 ## 5. Display and nonclaims
 
-The Mermaid layout is a reader aid. Horizontal position expresses the declared
-event progression, not measured duration or semantic distance. Node proximity,
+Read each diagram from top to bottom. The labels identify the evidence
+cutoffs. Spacing measures neither duration nor semantic distance. Node proximity,
 colour and arrows are not KSODI values. The figure does not show LLM internal
 states, prove uptake, recover private intention, establish identical meaning
 or validate a domain profile.
